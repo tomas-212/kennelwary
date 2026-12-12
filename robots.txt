@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tomas-212.github.io/kennelwary/sitemap.xml
